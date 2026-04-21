@@ -1,0 +1,17 @@
+# App name
+spring.application.name=taskmanager
+
+# Database config
+spring.datasource.url = jdbc:mysql://localhost:3306/taskmanager_db
+spring.datasource.username = ****
+spring.datasource.password = ****
+spring.datasource.driver-class-name = com.mysql.cj.jdbc.Driver
+
+# JPA / Hibernate config
+spring.jpa.hibernate.ddl-auto = update
+spring.jpa.show-sql = true
+spring.jpa.properties.hibernate.format_sql = ture
+spring.jpa.database-platform = org.hibernate.dialect.MySQLDialect
+
+# Port (optional, default is 8080)
+server.port = 8080
